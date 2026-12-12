@@ -1,0 +1,47 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TripFinder - Условия и FAQ</title>
+    <link rel="stylesheet" href="{% static 'tours/style.css' %}">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">✈ TripFinder</div>
+        <nav class="nav">
+            <a href="{% url 'index' %}">Туры</a>
+            <a href="#">Отели</a>
+            <a href="#">Авиабилеты</a>
+        </nav>
+        <button class="btn-login">Личный кабинет</button>
+    </header>
+
+    <main class="info-page">
+        <h1>Условия возврата и FAQ</h1>
+
+        <div class="info-block">
+            <h2>Как вернуть билет?</h2>
+            <p>Вы можете отменить бронирование не позднее чем за 48 часов до вылета. Для этого свяжитесь со службой поддержки по телефону или в личном кабинете.</p>
+        </div>
+
+        <div class="info-block">
+            <h2>Часто задаваемые вопросы (FAQ)</h2>
+            <p><strong>Вопрос:</strong> Можно ли изменить даты тура после бронирования?</p>
+            <p><strong>Ответ:</strong> Да, вы можете перенести даты, но может взиматься дополнительная плата со стороны отеля или авиакомпании.</p>
+        </div>
+
+        <a href="{% url 'index' %}" class="btn-back">← Вернуться на главную</a>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-info">
+            <h3>TripFinder</h3>
+            <p>Телефон поддержки: 8 (800) 555-35-35</p>
+        </div>
+    </footer>
+
+</body>
+</html>
